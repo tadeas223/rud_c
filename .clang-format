@@ -1,0 +1,42 @@
+BasedOnStyle: GNU
+Language: Cpp
+
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ContinuationIndentWidth: 4
+
+BreakBeforeBraces: Attach
+BraceWrapping:
+  AfterFunction: false
+  AfterControlStatement: false
+  AfterStruct: false
+  AfterEnum: false
+
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortCaseLabelsOnASingleLine: false
+
+SpaceBeforeParens: ControlStatements
+SpaceBeforeAssignmentOperators: true
+SpaceInEmptyParentheses: false
+
+PointerAlignment: Left
+
+ColumnLimit: 59
+
+AlignConsecutiveAssignments: false
+AlignConsecutiveDeclarations: false
+AlignOperands: false
+
+IndentCaseLabels: true
+
+SortIncludes: false
+
+AlwaysBreakAfterReturnType: All
+ReflowComments: false
+
+AlignAfterOpenBracket: Align
+BinPackArguments: true
+BinPackParameters: true

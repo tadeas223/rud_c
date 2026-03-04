@@ -1,25 +1,6 @@
 #ifndef RUD_TYPES_H
 #define RUD_TYPES_H
 
-#ifdef using_rud
-
-#define u8 rud_u8
-#define u16 rud_u16
-#define u32 rud_u32
-#define u64 rud_u64
-
-#define s8 rud_s8
-#define s16 rud_s16
-#define s32 rud_s32
-#define s64 rud_s64
-
-#define f32 rud_f32
-#define f64 rud_f64
-
-#define ascii rud_ascii;
-
-#endif
-
 typedef unsigned char rud_u8;
 typedef unsigned short rud_u16;
 typedef unsigned int rud_u32;

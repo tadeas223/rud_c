@@ -1,4 +1,5 @@
-sources += files(
-  'main.c'
+subdir('memory')
 
+sources += files(
+  'main.c',
 )

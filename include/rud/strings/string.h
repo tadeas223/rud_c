@@ -1,5 +1,5 @@
-#ifndef rud_string_string_h
-#define rud_string_string_h
+#ifndef rud_strings_string_h
+#define rud_strings_string_h
 
 #include "rud/types.h"
 
@@ -14,4 +14,4 @@ rud_string_to_cstr(rud_string* self);
 rud_ascii
 rud_string_get(rud_string* self, rud_u32 index);
 
-#endif
+#endif // rud_strings_string_h
